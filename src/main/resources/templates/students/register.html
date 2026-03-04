@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h1>Register Student</h1>
+
+<form th:action="@{/students/register}" 
+      th:object="${student}" 
+      method="post">
+
+    Name:
+    <input type="text" th:field="*{name}">
+    <span th:errors="*{name}"></span>
+    <br><br>
+
+    Email:
+    <input type="email" th:field="*{email}">
+    <span th:errors="*{email}"></span>
+    <br><br>
+
+    Major:
+    <input type="text" th:field="*{major}">
+    <span th:errors="*{major}"></span>
+    <br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+<br>
+<a th:href="@{/students/list}">Cancel</a>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home</title>
+</head>
+<body>
+
+<h1>Home Page</h1>
+
+<p th:text="${message}">Default Message</p>
+
+<a th:href="@{/students/list}">View Students</a>
+<br>
+<a th:href="@{/students/register}">Register Student</a>
+
+</body>
+</html>
